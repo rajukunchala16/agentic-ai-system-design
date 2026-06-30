@@ -26,4 +26,5 @@ dependencies = [
     "langchain-classic>=1.0.8",
     "ragas>=0.4.3",
     "langchain-community>=0.4.2",
+    "langgraph-checkpoint-sqlite>=3.1.0",
 ]
